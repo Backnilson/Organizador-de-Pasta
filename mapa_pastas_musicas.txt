@@ -1,0 +1,443 @@
+======================================================================
+RESUMO GERAL DO ACERVO (D:\)
+======================================================================
+Total de pastas com áudio: 207
+Total de arquivos de áudio: 5143
+Tamanho total dos áudios: 24.90 GB (26732453284 bytes)
+Total de pastas completamente vazias: 39
+
+Contagem por extensão de áudio:
+  .mp3: 5015
+  .wav: 59
+  .flac: 0
+  .m4a: 69
+  .aac: 0
+  .ogg: 0
+  .wma: 0
+  .aiff: 0
+
+Contagem de arquivos extras:
+  .zip: 3
+  .rar: 5
+  .mp4: 5
+  .m3u: 18
+  .m3u8: 0
+
+======================================================================
+PASTAS COM ARQUIVOS DE ÁUDIO
+======================================================================
+
+[1 arquivos] | D:\
+  Exemplos: GIRLS_spotdown.org.mp3
+[2 arquivos] | D:\Backup Virtual Dj[]\EUsersDenilsonAppDataLocal\VirtualDJ\1Nova pasta--\Sampler\djdembass.bank
+  Exemplos: Dj Dembas-Biancaa.mp3 ; Dj Dembas-Terror.mp3
+[2 arquivos] | D:\Backup Virtual Dj[]\EUsersDenilsonAppDataLocal\VirtualDJ\Sampler\djdembass.bank
+  Exemplos: Dj Dembas-Biancaa.mp3 ; Dj Dembas-Terror.mp3
+[77 arquivos] | D:\Baixadas 30-12
+  Exemplos: Aquecimento pra Elas_spotdown.org.mp3 ; Até Quebrar a Cama 2.0_spotdown.org.mp3 ; Aurora_spotdown.org.mp3
+[1 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass
+  Exemplos: P.I.T.T.Y. (Parecendo Uma Cafetina)_spotdown.org.mp3
+[1 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Black
+  Exemplos: With You_spotdown.org.mp3
+[8 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Black\Antigo
+  Exemplos: A Thousand Miles_spotdown.org.mp3 ; Bang Bang_spotdown.org.mp3 ; Could You Be Loved_spotdown.org.mp3
+[67 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Black\Antigo\boas
+  Exemplos: 4 Minutes (feat. Justin Timberlake & Timbaland)_spotdown.org.mp3 ; Ayo Technology_spotdown.org.mp3 ; Bandoleros_spotdown.org.mp3
+[133 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Black\Antigo\Boas fortes
+  Exemplos: 1 - Baby It's You_spotdown.org.mp3 ; 1, 2 Step (feat. Missy Elliott)_spotdown.org.mp3 ; 21 Questions_spotdown.org.mp3
+[8 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Black\Antigo\mais ou menos
+  Exemplos: (When You Gonna) Give It Up to Me - Radio Version_spotdown.org.mp3 ; All Of The Lights_spotdown.org.mp3 ; Lose Yourself_spotdown.org.mp3
+[1 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Black\BLACK 02\Baixadas 2026
+  Exemplos: Right Thurr_spotdown.org.mp3
+[24 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Black\BLACK 02\BLACK
+  Exemplos: 2 Chainz   They Know ft Cap 1  Ty Dolla $ign (FreeBase).mp3 ; 2 chainz ft cap 1-where u been.mp3 ; 2 chainz ft fergie-netflix.mp3
+[251 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Black\BLACK 02\BLACK ANTIGOS
+  Exemplos: 12 Faixa 12 remix.mp3 ; 16 - RUFF STUFF - RATED X.mp3 ; 2TUFF_10_RHYTM-90_FUNK.mp3
+[16 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Black\BLACK 02\BLACK CONHECIDOS
+  Exemplos: 2 chains-i'm different.mp3 ; 2 chainz ft kanye west-birthday song.mp3 ; 2 chainz ft rich homie quan-extra.mp3
+[37 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Black\BLACK 02\BLACK DAORA
+  Exemplos: 1st Cameras ft. Lil Uzi Vert_ Mac Miller _ Post Ma - 128K MP3.mp3 ; 2 Chainz - Birthday Song (Explicit) ft. Kanye West - 128K MP3.mp3 ; 2 Chainz - G.O.O.D. Morning (Europe Version) - 128K MP3.mp3
+[196 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Black\BLACK 02\BLACK DESCONHECIDO
+  Exemplos: 2 chainz ft betty idol-blue dolphin.mp3 ; 2 chainz ft the dream-goat.mp3 ; 2 chainz-a milli billi trilli.mp3
+[12 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Black\Danilo\Boa
+  Exemplos: 4 Raws_spotdown.org.mp3 ; Bad and Boujee (feat. Lil Uzi Vert)_spotdown.org.mp3 ; DNA._spotdown.org.mp3
+[2 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Black\Danilo\Mais Ou menos
+  Exemplos: Godzilla (feat. Juice WRLD)_spotdown.org.mp3 ; Started From the Bottom_spotdown.org.mp3
+[2 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Black\Denilson
+  Exemplos: Bump, Bump, Bump (feat. P. Diddy)_spotdown.org.mp3 ; My Nigga_spotdown.org.mp3
+[60 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Black\Denilson\Boa
+  Exemplos: Bacc Seat (feat. Ty Dolla $ign)_spotdown.org.mp3 ; Ballin' (with Roddy Ricch)_spotdown.org.mp3 ; Bapes_spotdown.org.mp3
+[15 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Black\Denilson\Mais Ou menos
+  Exemplos: 23_spotdown.org.mp3 ; Alright_spotdown.org.mp3 ; Ayo_spotdown.org.mp3
+[8 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Black\Muito Lenta
+  Exemplos: 7 rings_spotdown.org.mp3 ; Apologize_spotdown.org.mp3 ; Big Girls Don't Cry (Personal)_spotdown.org.mp3
+[3 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Black\Muito Lenta\Boa
+  Exemplos: Fallin'_spotdown.org.mp3 ; If I Ain't Got You_spotdown.org.mp3 ; Lose Control_spotdown.org.mp3
+[9 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Black\Mãe
+  Exemplos: Don't Phunk With My Heart_spotdown.org.mp3 ; Fergalicious_spotdown.org.mp3 ; Lose My Breath_spotdown.org.mp3
+[15 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Black\Mãe\Boa
+  Exemplos: Be Without You - Kendu Mix_spotdown.org.mp3 ; Because Of You_spotdown.org.mp3 ; Don't Forget About Us_spotdown.org.mp3
+[6 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Black\Mãe\Mais Ou menos
+  Exemplos: Airplanes (feat. Hayley Williams of Paramore)_spotdown.org.mp3 ; Down_spotdown.org.mp3 ; Heard It All Before_spotdown.org.mp3
+[9 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Black\NILTON
+  Exemplos: Mockingbird_spotdown.org.mp3 ; Not Afraid_spotdown.org.mp3 ; Numb _ Encore_spotdown.org.mp3
+[40 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Black\NILTON\Boa
+  Exemplos: 03' Bonnie & Clyde_spotdown.org.mp3 ; All Eyez On Me (ft. Big Syke)_spotdown.org.mp3 ; Angel_spotdown.org.mp3
+[16 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Black\NILTON\Mais ou menos
+  Exemplos: 2 Of Amerikaz Most Wanted (ft. Snoop Doggy Dogg)_spotdown.org.mp3 ; C.R.E.A.M. (Cash Rules Everything Around Me)_spotdown.org.mp3 ; Changes_spotdown.org.mp3
+[1 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Black\Novas
+  Exemplos: Peaches & Cream_spotdown.org.mp3
+[77 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Black\Pop
+  Exemplos: 24K Magic_spotdown.org.mp3 ; Adventure of a Lifetime_spotdown.org.mp3 ; All The Things She Said_spotdown.org.mp3
+[28 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Black\Pop\boas
+  Exemplos: American Boy_spotdown.org.mp3 ; Baby_spotdown.org.mp3 ; Beat It_spotdown.org.mp3
+[1 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Funk
+  Exemplos: MONTAGEM CAMERA LENTA_spotdown.org.mp3
+[6 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Funk\Antiga
+  Exemplos: Forte Pra dar Sorte_spotdown.org.mp3 ; MC Denny Vai Faz a Fila e Vem Uma De Cada Vez DJ Lindão_128k.mp3 ; MC WM Eita Novinha Maluca DJ Will O Cria Medley 2017_160k.mp3
+[12 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Funk\Antiga\Antiga - Marcante
+  Exemplos: Aprendestes.mp3 ; Bonde das Maravilhas - Aquecimento das Maravilhas - QUADRADINHO DE OITO CLIPE OFICIAL.mp3 ; DANÇA CREU.mp3
+[46 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Funk\Antiga\Funk antigo
+  Exemplos: A Quadrilha do R7 (KondZilla).mp3 ; Aprendestes.mp3 ; Bonde do Canguru - Nóis Tem O Que Nóis Quer - Clip Oficial KondZilla.mp3
+[1 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Funk\Antiga\Passinho dos maloka
+  Exemplos: MC LF e MC Denny - Garrafa transparente - Bumbum balançou (DJ KR3)_128k.mp3
+[160 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Funk\Baixadas
+  Exemplos: All I Have (feat. LL Cool J)_spotdown.org.mp3 ; Baby By Me_spotdown.org.mp3 ; Baby It's You_spotdown.org (1).mp3
+[2 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Funk\Dace Hall
+  Exemplos: Ela Quer Os Meninos DanceHall_spotdown.org.mp3 ; Toda Trabalhada_spotdown.org.mp3
+[17 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Funk\Inicio
+  Exemplos: BARULHINHO DO POCK POCK  (DJ Bruninho PZS, DJ Mano Lost) MC Gih PZS.mp3 ; Berimbau Descontrolado 3_spotdown.org.mp3 ; Berimbau Descontrolado_spotdown.org.mp3
+[13 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Funk\Inicio\Inicio- Inicio
+  Exemplos: -Bruxaria das Famosinhas_spotdown.org.mp3 ; 1- Vukadao.wav ; 2 - Toca Pancadão_spotdown.org.mp3
+[26 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Funk\Inicio\Set
+  Exemplos: 1 - RELIQUIAS DAS ANTIGAS PUTARI4 3.0 (DJs MONTANHA OFC, PATINETE, CHIPOKA E ALEF RODRIGO) (mandelao011)_128k.mp3 ; 1 - TRAIÇÃO É TRAIÇÃO VS HJ EU QUERO TRAIR MINHA NAMORADA - Os Havaianos e Mc Ricardo (DJ KS 011)_160k.mp3 ; 2 - MEGA COCOTA FEIA PRA KRL - (DJ VDS MIX) MC G3 2021_128k.mp3
+[5 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Funk\Minhas
+  Exemplos: BOTA BOTA BOTAA - MC BOB ANNE(DJ DEMBASS)_160k.mp3 ; Dj Dembass - Vapo Vapo Da Melhora.mp3 ; Poc Poc Das Criminosas - Dj Dembass_160k.mp3
+[2 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Funk\Set\Antigo
+  Exemplos: DJ MENOR 7 - AS MAIS TOCADAS DO MOMENTO VOL 1_160k.mp3 ; SET FINAL DO ANO - DJ Mandrake 100 Original (DJ Mandrake) 2021.mp3
+[3 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\Funk\virada
+  Exemplos: Bandido problemático_spotdown.org.mp3 ; Faz assim_spotdown.org.mp3 ; Jet na Beira Mar (feat. MC LUUKY, Boladin 211 & MC Rick)_spotdown.org.mp3
+[41 arquivos] | D:\Musicas 2.0\2026 - Dj Dembass\sacana music
+  Exemplos: 1 2 3 Senta no Meu Peru_spotdown.org.mp3 ; ACELERADA_spotdown.org.mp3 ; Acordei Naquele Pique_spotdown.org.mp3
+[36 arquivos] | D:\Musicas 2.0\Aniversario 07\150 BPM
+  Exemplos: 1- MC Nego da Marcone, Selminho DJ, DJ Denilson o clínico - Tu Ja Sabe o Que Eu Faço Lá No Meu Barraco (SPOTISAVER).mp3 ; 2- Shevchenko e Elloco, MC Mari, MC 10G - Xereca de Mel (SPOTISAVER).mp3 ; Comprei um Lança.mp3
+[8 arquivos] | D:\Musicas 2.0\Aniversario 07\150 BPM\Antigo - Funk 150
+  Exemplos: DENTRO DO CARRO HOJE VAI TER PUTARIA DJS ISAAC 22 E KEVIN.mp3 ; ENQUANTO O MENOR EMBRAZA COM A GARRAFA TRANSPARENTE BUM BUM BALANCOU DJS 2N DE NITEROI PL TORVIC.mp3 ; EU VOU PRO BAILE DA GAIOLA MUSICA NOVA 2018.mp3
+[41 arquivos] | D:\Musicas 2.0\Aniversario 07\Axe
+  Exemplos: AXÉ BLOND - pancadão.mp3 ; Balacubaco_spotdown.org.mp3 ; Bambolê.mp3
+[18 arquivos] | D:\Musicas 2.0\Aniversario 07\Brega Funk
+  Exemplos: _TZ DA CORONEL- TRAJADO DE GLOCK_128k.mp3 ; Conflito (feat. MC Torugo)_160k.mp3 ; ELE É NOVINHO E JÁ TEM PIROCÃO TIK TOK - TU TEM 15 ANOS E JÁ TEM - MC Marley e MC Carol_128k.mp3
+[170 arquivos] | D:\Musicas 2.0\Aniversario 07\Forro
+  Exemplos: 5 Da Manhã_spotdown.org.mp3 ; A Noite - Ao Vivo_spotdown.org.mp3 ; A Pegada do Vaqueiro_spotdown.org.mp3
+[293 arquivos] | D:\Musicas 2.0\Aniversario 07\Funk Antigo
+  Exemplos: 10 Mandamentos_spotdown.org.mp3 ; 24 horas por dia_spotdown.org.mp3 ; A Firma Ta a Mil_spotdown.org.mp3
+[15 arquivos] | D:\Musicas 2.0\Aniversario 07\Funk pra elas
+  Exemplos: Anderson Neiff, Mano Cheffe - Tua Ex É uma Delícia (SPOTISAVER).mp3 ; AQUECENDO O BUMBUM VS COLOMBIA (DJ LUAN LIMA) 2K18 (1).mp3 ; Dj Guuga, Mc Pierre - Helicóptero 2 (SPOTISAVER).mp3
+[59 arquivos] | D:\Musicas 2.0\Aniversario 07\Hitzin
+  Exemplos: Ama Um Maloqueiro_spotdown.org.mp3 ; Anitta, Lexa, Luísa Sonza, MC Rebecca - Combatchy (Letra Oficial).mp3 ; Aquecendo Com Yuri Gabe_spotdown.org.mp3
+[164 arquivos] | D:\Musicas 2.0\Aniversario 07\MPB- ROCK ETC
+  Exemplos: 2345MEIA78_spotdown.org.mp3 ; A Barata_spotdown.org.mp3 ; A Cera_spotdown.org.mp3
+[6 arquivos] | D:\Musicas 2.0\Aniversario 07\Pagode
+  Exemplos: A Pagodeira - Ao Vivo_spotdown.org.mp3 ; Me Perdoa_spotdown.org.mp3 ; P do Pecado - Ao Vivo_spotdown.org (1).mp3
+[76 arquivos] | D:\Musicas 2.0\Aniversario 07\Pagode\Mais Anitigo
+  Exemplos: 4 da Manhã _ Sou Favela _ Preservê - Presença 15 Anos _ Samba e Pagode.mp3 ; Amiga Da Minha Mulher.mp3 ; Art Popular - É No Pagode ( Ao Vivo ).mp3
+[3 arquivos] | D:\Musicas 2.0\Aniversario 07\Pagode\Mais Anitigo\Firmono
+  Exemplos: D Black - 1 Minuto (Official Video).mp3 ; Fica Combinado Assim.mp3 ; Lágrimas Vão e Vem.mp3
+[202 arquivos] | D:\Musicas 2.0\Aniversario 07\Pop
+  Exemplos: 24K Magic_spotdown.org.mp3 ; 7 rings_spotdown.org.mp3 ; A Thousand Miles_spotdown.org.mp3
+[32 arquivos] | D:\Musicas 2.0\Aniversario 07\Rap
+  Exemplos: 09 Face Oculta Trilha Sonora do Gueto.mp3 ; 11 Vermes da Terra Trilha Sonora do Gueto.mp3 ; A vida É Desafio - Nada Como Um Dia Após O Outro Dia (Chora Agora).mp3
+[4 arquivos] | D:\Musicas 2.0\Aniversario 07\Rap\Nova pasta
+  Exemplos: Edi Rock - That's My Way (Audio Oficial) feat. Seu Jorge.mp3 ; Hungria Hip Hop - Coração de Aço (Áudio).mp3 ; Tribo da Periferia - Imprevisível (Official Music Video).mp3
+[35 arquivos] | D:\Musicas 2.0\Aniversario 07\Reggae
+  Exemplos: A Droga do Amor.mp3 ; Acústico 1Kilo - Deixe-me Ir (Baviera, Knust e Pablo Martins).mp3 ; Andei Só (Ao Vivo).mp3
+[2 arquivos] | D:\Musicas 2.0\Aniversario 07\Reggae\Nova pasta
+  Exemplos: Acústico 1Kilo - Deixe-me Ir (Baviera, Knust e Pablo Martins).mp3 ; Ana gabriela- Bilhete ( clipe ).mp3
+[2 arquivos] | D:\Musicas 2.0\Aniversario 07\Samba
+  Exemplos: Coisinha do Pai_spotdown.org.mp3 ; Dança Do Bole, Bole_spotdown.org.mp3
+[3 arquivos] | D:\Musicas 2.0\Aniversario 07\Samba\Falamansa
+  Exemplos: Rindo À Toa_spotdown.org.mp3 ; Xote da Alegria_spotdown.org.mp3 ; Xote Dos Milagres_spotdown.org.mp3
+[204 arquivos] | D:\Musicas 2.0\Aniversario 07\Sertanejo
+  Exemplos: 1 - Jorge & Mateus - Seu Astral - Ao Vivo (SPOTISAVER).mp3 ; 12 Horas _ Pra Você Acreditar - Ao Vivo_spotdown.org.mp3 ; 3 Batidas - Ao Vivo_spotdown.org.mp3
+[87 arquivos] | D:\Musicas 2.0\Aniversario 07\Sertanejo\Sertenejo
+  Exemplos: Amor ou o Litrão Brega-Menor Nico(KondZilla).mp3 ; Bora_128k.mp3 ; Bruno e Barretto - Farra, Pinga e Foguete (Clipe Oficial).mp3
+[16 arquivos] | D:\Musicas 2.0\Aniversario 07\Sertanejo\Sertenejo\Boa
+  Exemplos: Arranhão - henrique e juliano.mp3 ; Carpinteiro - Elias Monkbel & Nattan Participação Orlandinho _160k.mp3 ; DJ Guuga e DJ Ivis - Volta Bebê, Volta Neném (VideoClipe) Oficial_160k.mp3
+[14 arquivos] | D:\Musicas 2.0\Aniversario 07\Sertanejo\Sertenejo\Boa\2022
+  Exemplos: DENGO - João Gomes (Digo ou Não Digo).mp3 ; Felipe Amorim - No Ouvidinho (Ai ai ai Eu gosto quando você senta) (Clipe Oficial).mp3 ; Guilherme e Benuto feat @Hugo e Guilherme  - Haja Colírio _ DVD Deu Rolo.mp3
+[23 arquivos] | D:\Musicas 2.0\Aniversario 07\Sertanejo\Sertenejo\Boa\Nova pasta
+  Exemplos: (Late Coração)Ávine e Matheus Fernandes - Coração Cachorro Clipe Oficial _160k.mp3 ; Aquelas Coisas_160k.mp3 ; Baby me atende ; matheus fernandes e dilsinho.mp3
+[4 arquivos] | D:\Musicas 2.0\Aniversario 07\Sertanejo\Sertenejo\oizeiro
+  Exemplos: forro Espirra o Lança_160k.mp3 ; FORRÓ ESCOLIOSE-PANTANAL_160k.mp3 ; SEXTOU - Biu do Piseiro e Pedrinho Pisadinha (Clipe Oficial)_128k.mp3
+[91 arquivos] | D:\Musicas 2.0\Aniversario 07\Trap
+  Exemplos: 777-666_spotdown.org.mp3 ; A Morte do Autotune_spotdown.org.mp3 ; Acende o Isqueiro_spotdown.org.mp3
+[17 arquivos] | D:\Musicas 2.0\Aniversario 07\Trap\Aniversario lais
+  Exemplos: A Internet É Toxica_spotdown.org.mp3 ; Amiga Best_spotdown.org.mp3 ; Apaixonou Eu_spotdown.org.mp3
+[2 arquivos] | D:\Musicas 2.0\Aniversario\Eletronica
+  Exemplos: Calvin Harris - Feel So Close - Radio Edit (SPOTISAVER).mp3 ; Calvin Harris - Summer (SPOTISAVER).mp3
+[9 arquivos] | D:\Musicas 2.0\Aniversario\famosinhas
+  Exemplos: DJ Japa NK, MC Meno K, MC Ryan SP - Posso Até Não Te Dar Flores (SPOTISAVER).mp3 ; DJ Japa NK, MC Ryan SP, MC Meno K - SET DO JAPA NK 2.0 (SPOTISAVER).mp3 ; MC GP, Mc Lele JP, DJ DAVI DOGDOG - ME POSTOU NO DAILY - FESTA DO BIG G (SPOTISAVER).mp3
+[9 arquivos] | D:\Musicas 2.0\Aniversario\Funk
+  Exemplos: Mc Don Juan - Amar Amei (SPOTISAVER).mp3 ; MC Du Black, Delacruz, Dj Salgueirinho - Tudo Aconteceu (SPOTISAVER).mp3 ; MC Du Black, DJ 2F - Gaiola É o Troco (SPOTISAVER).mp3
+[3 arquivos] | D:\Musicas 2.0\Aniversario\Funk\inicio
+  Exemplos: DJ P13, MC Nego JT, MC 2jhow - Mega do Beco (SPOTISAVER).mp3 ; MC K.K, Dj TG Beats, Dj Aurélio - Agudo Mágico 3 (SPOTISAVER).mp3 ; Mc Mr. Bim, Maax Deejay - Vai Cavala (SPOTISAVER).mp3
+[6 arquivos] | D:\Musicas 2.0\Aniversario\Funk\mandela
+  Exemplos: DJ Douglinhas, DJ Miller Oficial, MC Torugo - Puta É Só um Detalhe (SPOTISAVER).mp3 ; DJ FELYPINHO 013, DJ Neguinho Do Uno - India Safada (SPOTISAVER).mp3 ; DJ Gaby Soares, MC BIEL SJ, Dj Henrique de Ferraz - Dando Murro Na Costela (SPOTISAVER).mp3
+[2 arquivos] | D:\Musicas 2.0\Aniversario\Funk\set
+  Exemplos: Dj GM, Mc Paiva ZS, Triz - Set Dj Gm 6.0 (SPOTISAVER).mp3 ; MC Joãozinho VT, MC Tuto, MC Vine7 - Tropa do Sem K.O (SPOTISAVER).mp3
+[2 arquivos] | D:\Musicas 2.0\Baile
+  Exemplos: Chapa Máxima_spotdown.org.mp3 ; Rebola não para_spotdown.org.mp3
+[15 arquivos] | D:\Musicas 2.0\Baile\Conhecidas-Famosinhas
+  Exemplos: Aperta 70_spotdown.org.mp3 ; Brisada Que Ela Se Joga_spotdown.org.mp3 ; Cada Vez Mais Gostosa_spotdown.org.mp3
+[16 arquivos] | D:\Musicas 2.0\Baile\Conhecidas-Famosinhas\Famosinha - Mandela
+  Exemplos: 3 - MONTAGEM BAILE DE FAVELA_spotdown.org.mp3 ; Bolha do Catucadão_spotdown.org.mp3 ; Construção de Amor_spotdown.org.mp3
+[21 arquivos] | D:\Musicas 2.0\Baile\Conhecidas-Famosinhas\Melhores
+  Exemplos: Bolha do Catucadão_spotdown.org.mp3 ; Cachorrinha de Madame_spotdown.org.mp3 ; Construção de Amor_spotdown.org.mp3
+[4 arquivos] | D:\Musicas 2.0\Baile\Conhecidas-Famosinhas\Passinho
+  Exemplos: Dally_spotdown.org.mp3 ; Ela ké Leitada_spotdown.org.mp3 ; O Vovô Não Ta Casado_spotdown.org.mp3
+[1 arquivos] | D:\Musicas 2.0\Baile\Funk Dace-Hall
+  Exemplos: Rebola não para_spotdown.org.mp3
+[11 arquivos] | D:\Musicas 2.0\Baile\Lenta-Set
+  Exemplos: 365 Dias (Vida Mansa)_spotdown.org.mp3 ; Angelotti💄_spotdown.org.mp3 ; Calculista_spotdown.org.mp3
+[15 arquivos] | D:\Musicas 2.0\Baile\Lenta-Set\Melhores
+  Exemplos: A Firma Segue Lucrando_spotdown.org.mp3 ; Amo Minha Favela_spotdown.org.mp3 ; Chapa do Chatão_spotdown.org.mp3
+[45 arquivos] | D:\Musicas 2.0\Baile\Mandela
+  Exemplos: 012 LITORAL_spotdown.org.mp3 ; AUTOMOTIVO CHAPOLIN_spotdown.org.mp3 ; Balança Pros Liderança_spotdown.org.mp3
+[17 arquivos] | D:\Musicas 2.0\Baile\Mandela\Mandela-Mandela
+  Exemplos: Aquela Música Lá Só Que Aqui Eh 011.mp3 ; Balança e Bafora_spotdown.org.mp3 ; Bem-Vinda ao Submundo_spotdown.org.mp3
+[15 arquivos] | D:\Musicas 2.0\Baile\Mandela\Melhores
+  Exemplos: 244_spotdown.org.mp3 ; BALA NO COPO DELA_spotdown.org.mp3 ; Berimbau das Arabia_spotdown.org.mp3
+[1 arquivos] | D:\Musicas 2.0\Baile\Mtg
+  Exemplos: MTG PASSA PASSA PRA EU SARRAR_spotdown.org.mp3
+[36 arquivos] | D:\Musicas 2.0\Baile\Pra elas
+  Exemplos: A JULIA DESCE - MC MR Bim, MC GW, MC RD - Vem Jogando (DJ Robão).mp3 ; AMOR É O CRLH - MC DUZINHO (SELMINHO DJ)_160k.mp3 ; AQUECIMENTO PRAS MENINAS - MC RD  MR Bim - Taca essa raba pra ca (DJ Menor PR, DJ Bruninho do Pira).mp3
+[6 arquivos] | D:\Musicas 2.0\Baile\Pra elas\antiga
+  Exemplos: A Queda - Gloria Groove.mp3 ; Elas Gostam de Gasolina - Anderson & o Vei da Pisadinha FitDance (Coreografia) Dance Video_160k.mp3 ; GLORIA GROOVE - VERMELHO (CLIPE OFICIAL).mp3
+[4 arquivos] | D:\Musicas 2.0\Baile\Pra elas\Famosa 2026 - TikTok
+  Exemplos: Anderson Neiff, Mano Cheffe - Tua Ex É uma Delícia (SPOTISAVER).mp3 ; Especial Fim de Ano MC GW (Medley 2025) - MC GW (youtube).mp3 ; JETSKI_spotdown.org.mp3
+[45 arquivos] | D:\Musicas 2.0\Baile\Pra elas\Famosa 2026 - TikTok\TikTok antigo
+  Exemplos: AMA PORRA NENHUMA_ SÓ QUERIA ESTORQUI MEU DINHEIRO (DJ Miller)(MP3_320K).mp3 ; Anitta_ PEDRO SAMPAIO - NO CHÃO NOVINHA(MÚSICA DO TIKTOK)(MP3_320K).mp3 ; BALANÇA A GLOCK_160k.mp3
+[21 arquivos] | D:\Musicas 2.0\Baile\Pra elas\Famosa 2026 - TikTok\TikTok antigo\Nova pasta
+  Exemplos: Ana Castela - Pipoco ft. @MELODY OFICIAL  e @DJ Chris no Beat (Clipe Oficial).mp3 ; CHILL BILL VS FUNK RJ  DJS LK PEDRIN BRENO  TIKTOK ASSOBIO(MP3_320K).mp3 ; L7NNON _ BIEL DO FURDUNCINHO - Ai Preto -- (part. Bianca)(MP3_320K).mp3
+[5 arquivos] | D:\Musicas 2.0\Baile\Pra elas\Mandela
+  Exemplos: HOJE TU SE CONTAGIA_spotdown.org.mp3 ; Ritmada do Lx_spotdown.org.mp3 ; Ritmo Proibido_spotdown.org.mp3
+[15 arquivos] | D:\Musicas 2.0\Dj Dembass\eletronica
+  Exemplos: All in One - Bella Ciao.mp3 ; Armin van Buuren vs Vini Vici feat  Hilight Tribe   Great Spirit Cartoon Version.mp3 ; Armin van Buuren vs Vini Vici feat. Hilight Tribe - Great Spirit (Extended Mix).mp3
+[3 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk
+  Exemplos: MC Ingryd - Vem Me Satisfazer (DJ Henrique da VK) Peixinho Filmes.mp3 ; O NEGÃO QUE FOI HORRIVEL TA BOTANDO PRA POCAR VOU BOTAR PRA POCAR - MC PR (DJ Pedro Azevedo e DJ JB)_160k.mp3 ; PASSINHO DO WAGNER ( DJ TK )_160k.mp3
+[5 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Antigos;Conhecidos\2020
+  Exemplos: _TU GEMENDO ALTO - MC DENNY MENOSAAINT & MC OLIVER (DJ JEEH FDC)_160k.mp3 ; A JULIA DESCE - MC Mr Bim, MC Gw, MC Rd ( DJ Robão )_128k.mp3 ; CAI DEVAGARINHO ATÉ EM BAIXO, TO ENTENDENDO NADA - MC Rennan (DJ Braga) 2020.mp3
+[104 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Antigos;Conhecidos\Funk Mandelao
+  Exemplos: Alguém Tem Isqueiro.mp3 ; AQUECIMENTO DJ ISAQUE - VOL 01 (128 kbit s) (via Skyload).audio.m4a ; BEAT DO BEGA 2 - DJ ERY - O MAESTRO DOS FLUXOS - MC GW, MR Bim e Menor MT.mp3
+[26 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Funk Concientes
+  Exemplos: 8ª Cypher 4M.mp3 ; Cartel do 900 - MC Kevin, IG, Rick, Menor da VG, Hariel e Don Juan - Pablo Escobar (GR6 Explode).mp3 ; Cupido.mp3
+[34 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Funk Concientes\2021-2022
+  Exemplos: Avisa lá 3 - Mc Kelvinho , Mc Hariel, Kayblack, Mc Ryan Sp e Kyan.mp3 ; Bem Melhor - Mc Lipi Mc Hariel.mp3 ; Bem Sucedido de Marte.mp3
+[30 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Funk Concientes\2021-2022\Novas
+  Exemplos: __Sem Pressa__ MC GP_ MC Ryan SP_ MC Kadu e MC Kanhoto (GR6 Explode) Caio Passos e Guh Mix(MP3_320K).mp3 ; A Cara do Crime NÓS INCOMODA - MC Poze do Rodo Bielzin PL Quest MC Cabelinho (prod. Neobeats)_160k.mp3 ; Apita- Costa Gold & Ryan Sp].mp3
+[26 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Funk Concientes\2021-2022\Trap
+  Exemplos: 777-666_160k.mp3 ; A Cunhada_160k.mp3 ; Anota Placa_Poze.mp3
+[5 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Funk Concientes\2021-2022\Trap\novas
+  Exemplos: Gatinha_160k.mp3 ; Lil Nas X - Old Town Road (vídeo oficial) com Billy Ray Cyrus.mp3 ; lil nas x jack harlow - industry baby.mp3
+[2 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Funk Concientes\2021-2022\Trap\novas\2021
+  Exemplos: Chefin - 212.mp3 ; Pandora - Dj Matt-d.mp3
+[4 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Funk Concientes\passado e presente
+  Exemplos: 1 Milhão de Sonhos_160k.mp3 ; MC Kevin - Palhaço (Prod.DJ Glenner e DJ Negret)_160k.mp3 ; MC Kevin - Sistema (Prod.DJ Pedro Lotto e DJ Wall_160k.mp3
+[5 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Funk Concientes\passado e presente\boa
+  Exemplos: MC Kevin - Trilha (Prod.DJ Wall)_160k.mp3 ; MC Kevin - Vida Longa (DJ Negret e DJ Luan MPC)_160k.mp3 ; MC Kevin Feat MC PH - Opção (Prod.DJ Perera)_160k.mp3
+[19 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Inicio
+  Exemplos: BEAT AUTOMOTIVO 4 - DJ ERY - BOTA BOTA VS BOTO BOTO (DJ Ery)_128k.mp3 ; BEAT BRUTAL, TU TÁ DE OLHO NO MEU P4U - MC Denny, MC GW e MC Morena (DJ DZ e DJ Jhow) 2020.mp3 ; ESTILO NICOLAS CAGEZINHO STATUS TIKTOK - MC Joãozinho DR e Markim WF (Prod. DJ Markim WF)_128k (1).mp3
+[2 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Inicio\set começa
+  Exemplos: 20 MINUTOS DE DJ GUINA  ESPECIAL 2022.mp3 ; SET FINAL DE ANO - DJ BLAKES SÓ MANDELÃO ORIGINAL (DJ Blakes) 2021 (320 kbps).mp3
+[12 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Lucas beats
+  Exemplos: COM OU SEM MIM - VERSÃO FUNK (DJ LUCAS BEAT).mp3 ; COMPREI UM LANÇA PRA BAFORAR COM ELA - HOJE É ANIVERSÁRIO DELA - MC Jacaré e DJ S2K.mp3 ; Disco Arranhado - Malu Remix Dj Lucas Beat_160k.mp3
+[11 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Lucas beats\Segunda Pasta
+  Exemplos: BEAT BRUTAL - VOU TE MACHUCAR DAQUELE JEITO QUE TU GOSTA (DJ DZ e DJ Digo Beat).mp3 ; BEAT DA RIHNNȺ - MC Theuzyn (Funk Remix) by Sr. Nescau.mp3 ; BEAT TREVO DE 4 FOLHAS (FUNK REMIX) by DJ Lucas Beat  Canal Sr. Nescau.mp3
+[2 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Mandelao\aquele magrao
+  Exemplos: Magrão da Flauta (feat. Mc Rd)_160k.mp3 ; TRAVA NA POSE 🤳📸 - MC TOPRE & MC RENNAN ( DJ PATRICK MUNIZ & DJ OLLIVER)_160k.mp3
+[27 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Mandelao\Beat
+  Exemplos: AGRESSIVO DAS TREVAS ( DJ Wizard, DJ Djalma DZ7 e DJ Léo da 17 )_160k.mp3 ; BARULHINHO QUANDO EU SOCO FORTE, POCK POCK - DJ GUINA e MC GIH PZS.mp3 ; BATE A BUNDINHA VAI SUA CAVALA  MC VINI DO KX  DJ PABLO RB.mp3
+[8 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Mandelao\Beat\Beat Forte
+  Exemplos: BARULHINHO DO POCK POCK  (DJ Bruninho PZS, DJ Mano Lost) MC Gih PZS.mp3 ; BEAT AGRESSIVO - KIKA UMA VEZ, KIKA DE NOVO (DJ PABLO RB  DJ TENEBROSO).mp3 ; DJ VITU ÚNICO & DJ PABLO RB - ULTRA POCAÇÃO ENIGMÁTICA_160k.mp3
+[8 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Mandelao\Magrao
+  Exemplos: _RAPOSO - MC Gordão e MC Roldon Feat. É o wagneriz_160k.mp3 ; Magrão Da 3 Idade - parte 2 (DJ Gouveia) Mc Gw ft Mc Magrinho.mp3 ; MAGRÃO DO WAGNER 3 (DJ Patrick Muniz) Mc s GW, VN 085, Jhoninho e Renatinho Falcão_160k.mp3
+[37 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Mandelao\Mandelão
+  Exemplos: AI AI AI BEBE vs AI AI QUE QUE FOI_ TA DOENDO • JC NO BEAT e DJ F7 (MC Teteu GR6 e MC Delux)(MP3_320K).mp3 ; Ai Ai Ai Calma.mp3 ; BEAT DA BOLHA ROMANA  MC RD  MC PONEIS  DJ PEDRO AZEVEDO  DJ MALOKA.mp3
+[49 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Mandelao\Mandrake
+  Exemplos: A MÃO É DE PRINCESA MAIS A BOCA É DE FADA - MC GW (DJ Mano Lost, DJ Bruninho PZS) (320 kbps).mp3 ; AE PIRANHA TU SABE QUE HORAS SÃO⏱️ - MC Delux e Renatinho Falcão (DJ Patrick Muniz)_160k.mp3 ; AQUECIMENTO FICA DE 4  - EMPURRA EMPURRA  - DJ Mano Lost, MC Rennan (320 kbps).mp3
+[6 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Mandelao\Mandrake\Forte
+  Exemplos: AGRESSIVO DAS TREVAS ( DJ Wizard, DJ Djalma DZ7 e DJ Léo da 17 )_160k.mp3 ; BERIMBAU DAS ARABIA (DJ Mandrake, DJ Henrique De SM e DJ Patrick Muniz) MC Renatinho Falcão.mp3 ; BOA = MEGA SEQUÊNCIA DO VAPO VAPO  MC GW  DJ Kadu Original.mp3
+[2 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Mandelao\Mandrake\Patrick
+  Exemplos: AUTOMOTIVO AS PERER3CA PULA PULA - DJ PATRICK MUNIZ ft DJ MANO LOST e MC NAUAN (mandelao011)_128k.mp3 ; AUTOMOTIVO DOS MANDELA 2 - MC Buraga e MC Kitinho (DJ TN Beat e DJ Patrick Muniz)_160k.mp3
+[6 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Minhas
+  Exemplos: BOTA BOTA BOTAA - MC BOB ANNE(DJ DEMBASS)_160k.mp3 ; Dj Dembass - Vapo Vapo Da Melhora.mp3 ; inicio.wav
+[12 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Novos;Conhecido
+  Exemplos: A JULIA DESCE - MC MR Bim, MC GW, MC RD - Vem Jogando (DJ Robão)_160k.mp3 ; BOTAÇÃO - TCHAU OBRIGADO - MC GW (DJ Miller).mp3 ; DJ Henrique de Ferraz - Indio come xota, indio come cu - MC Indio e MC GW_128k.mp3
+[14 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Novos;Conhecido\2020
+  Exemplos: Ai Que Saudade da Danada 2.mp3 ; BALANÇA A RABA NA ONDA DA BALA - MC Juninho da VD (DJ Olliver e DJ Léo da 17).mp3 ; CONTAGEM REGRESSIVA - MC BRYAN SS MC DIEGUIN MC KITINHO (NETO DJ & DJ RENAN)_128k.mp3
+[43 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Novos;Conhecido\Famosinhas
+  Exemplos: 17 TO BOTANDO - MCs RD, BURAGA  PEDRINHO (DJ GUSTAVO DA V) 2020.mp3 ; AI CALICA QUER DA PROS AMIGUINHO DA BOCA - MC Cyclope (DJ Pedrinho Da ZL e DJ F7)_160k.mp3 ; AI CARALHO ELE É FODA O DJ DO BAILE SEMPRE TEM.mp3
+[20 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Novos;Conhecido\Famosinhas\boa
+  Exemplos: 17 TO BOTANDO - MCs RD, BURAGA  PEDRINHO (DJ GUSTAVO DA V) 2020.mp3 ; CATUCADA PROFUNDA - MC Igão (DJ F7, DJ Luan BH, DJ Tití e WL Do MVP)_160k.mp3 ; ESPECIAL BEGA, PEGA NO CIPÓ A MODA AGORA É - JA INVENTARAM O RAM RAM RAM (DJ BRUNO PRADO)_160k.mp3
+[9 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Novos;Conhecido\TikTok
+  Exemplos: NÓS É MALVADÃO MERMO - QUER SENTAR NO COLO DO PAI - TIK TOK (JL O ÚNICO & SALGUERINHO)_128k.mp3 ; Pira Nos Caipira - Dj Chris no Beat.mp3 ; Roct Pot 02_160k.mp3
+[12 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Novos;Conhecido\TikTok\2022
+  Exemplos: 212 _ Chefin (Prod. EREN)(MP3_320K).mp3 ; BERIMBAU DOS BAILES - VOU TE EMPURRAR - FUNK TIKTOK(MP3_320K).mp3 ; Black Lança - MC Fael Halls_ MC DDSV_ DJ C4 - TikTok Challenge (KondZilla)(MP3_320K).mp3
+[36 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Pra elas
+  Exemplos: A JULIA DESCE - MC MR Bim, MC GW, MC RD - Vem Jogando (DJ Robão).mp3 ; AMOR É O CRLH - MC DUZINHO (SELMINHO DJ)_160k.mp3 ; AQUECIMENTO PRAS MENINAS - MC RD  MR Bim - Taca essa raba pra ca (DJ Menor PR, DJ Bruninho do Pira).mp3
+[6 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Pra elas\Nova pasta
+  Exemplos: A Queda - Gloria Groove.mp3 ; Elas Gostam de Gasolina - Anderson & o Vei da Pisadinha FitDance (Coreografia) Dance Video_160k.mp3 ; GLORIA GROOVE - VERMELHO (CLIPE OFICIAL).mp3
+[45 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Pra elas\TikTok
+  Exemplos: AMA PORRA NENHUMA_ SÓ QUERIA ESTORQUI MEU DINHEIRO (DJ Miller)(MP3_320K).mp3 ; Anitta_ PEDRO SAMPAIO - NO CHÃO NOVINHA(MÚSICA DO TIKTOK)(MP3_320K).mp3 ; BALANÇA A GLOCK_160k.mp3
+[21 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Pra elas\TikTok\Nova pasta
+  Exemplos: Ana Castela - Pipoco ft. @MELODY OFICIAL  e @DJ Chris no Beat (Clipe Oficial).mp3 ; CHILL BILL VS FUNK RJ  DJS LK PEDRIN BRENO  TIKTOK ASSOBIO(MP3_320K).mp3 ; L7NNON _ BIEL DO FURDUNCINHO - Ai Preto -- (part. Bianca)(MP3_320K).mp3
+[9 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Rave
+  Exemplos: BEAT AGRESSIVO - KIKA UMA VEZ, KIKA DE NOVO (DJ PABLO RB  DJ TENEBROSO).mp3 ; DJ ERY  DJ GBRISA - BEAT AUTOMOTIVO 5.mp3 ; DJ ERY - SEQUÊNCIA DO TOMA TOMA - MC’s Pett e Bobii_160k.mp3
+[2 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Rave\Boa
+  Exemplos: 03 - RAVE PSICODÉLICA  DJ GBR (feat. Biel Rocha, MC GW, MC BN).mp3 ; MONTAGEM - FLAUTA ALUCINANTE  EU SENTO REBOLANDO VS EU SENTO E ME ACABO ( DJ DUUH ).mp3
+[1 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Remix\Ate Na Transa
+  Exemplos: ATÉ NA TRANSA VS ACABOU A ÁGUA - MCs Menor MT, Teteu, Livinho, 3L (DJ Paulinho Único).mp3
+[1 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Remix\beat matue
+  Exemplos: BEAT AGRESSIVO DO MATUE - JOGA PRO ALTO (DJ Bruninho PZS, DJ Mano Lost)_160k.mp3
+[1 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Remix\Bum Bum
+  Exemplos: MEGA AQUECIMENTO DO BUMBUM - DJ Matheus da ul  MC GIL ZS.mp3
+[1 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Remix\Carimbando;Botada
+  Exemplos: VAI CARIMBANDO VS É SÓ BOTADA - MC s Menor MT, Levin, Pelourinho (DJ s LW, Bruninho PZS e Colombo)_160k.mp3
+[1 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Remix\Casa do seu ze
+  Exemplos: HOJE NA CASA DO SEU ZÉ VAI ROLAR UMA PTARIA VS MANDELÃO (DJ Lucas Beat).mp3
+[1 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Remix\e que ela roda a cidade inteira pra
+  Exemplos: MTG - BANDIDO PREFERIDO X SEU BANDIDO PERFEITO (DJ BRENIN) SOM CAPIXABA 2021_160k.mp3
+[1 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Remix\Eu sento e me acabo
+  Exemplos: EU SENTO E ME ACABO VS VEM DANDO A SENTADINHA - MC THEUS CBA.mp3
+[1 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Remix\Indo come xota
+  Exemplos: E VUK VUK AGRESSIVO (DJ HS 011 E DJ Paulinho Unico) 2020.mp3
+[1 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Remix\Joga a bundinha pra tras
+  Exemplos: MEGA NOSTALGIA AGRESSIVA (DJ Ping Pong)_160k.mp3
+[2 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Remix\late coraçao remix
+  Exemplos: (Late Coração)Ávine e Matheus Fernandes - Coração Cachorro Clipe Oficial _160k.mp3 ; Rave Coração Cachorro - Funk Remix (DJ GP DA ZL)_128k.mp3
+[1 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Remix\Lelalaue vou namorar pra que
+  Exemplos: MONTAGEM - LELALAUE FIM DE ANO (GORDÃO DO PC)_160k.mp3
+[1 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Remix\Livinho
+  Exemplos: CATUCA COM CARINHO - MC Livinho (DJ Teixeira DJ Blakes, DJ K, DJ Digo Beat e DJ Léo da 17) 2020.mp3
+[1 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Remix\Lucas Beat
+  Exemplos: Vai no Chão Doidona_160k.mp3
+[1 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Remix\Mais amor daleste
+  Exemplos: DJ VINI ZS - MC DALESTE, MAIS AMOR MENOS REQUALQUE (BEAT AGRESSIVO).mp3
+[1 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Remix\Namorar
+  Exemplos: MONTAGEM - LELALAUE FIM DE ANO (GORDÃO DO PC)_160k.mp3
+[1 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Remix\Olha o barulhinho da cama
+  Exemplos: OLHA BARULHINHO DA CAMA - MC RD ,MC NAUAN & SILVA MC (DJ F7)_160k.mp3
+[2 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Remix\Talarica
+  Exemplos: RAVENEJO SENTIMENTO LOUCO VS TALARICA - DJ Lezinho no Beat, DJ TN Beat  JC NO BEAT.mp3 ; TUS TUS QUERO VER  VS TALARICA - DJ Paulinho Unico DJ Guilherme MDF).mp3
+[1 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Remix\to fumando cha
+  Exemplos: MONTAGEM - LELALAUE FIM DE ANO (GORDÃO DO PC)_160k.mp3
+[2 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Remix\Vem ca me da
+  Exemplos: MONTAGEM - VEM CÁ ME DA (DJ Pablo RB e DJ Léo da 17)_160k.mp3 ; MONTAGEM - VEM CÁ ME DA 2.mp3
+[9 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Sobras Melodia;Beat
+  Exemplos: _TU GEMENDO ALTO - MC DENNY MENOSAAINT & MC OLIVER (DJ JEEH FDC)_160k.mp3 ; A NOITE É DOS SOLTEIROS - TO NEM AI - MC Topre, MC Gui Andrade, MC MM (Two Maloka).mp3 ; AUTOMOTIVO - EU TO OUVINDO UM BARULHÃO (DJ eduardo).mp3
+[12 arquivos] | D:\Musicas 2.0\Dj Dembass\Funk\Zueras
+  Exemplos: FALA 300 - MC Digu - Quantas botadas cê quer (DJ Leo Sheik e Dan Soares no Beat).mp3 ; Golpe Trocado_160k.mp3 ; hoje-eu-fico-com-a-outra-pensando-em-voce-edy-lemond-dj-lucas-beat.mp3
+[2 arquivos] | D:\Musicas 2.0\Sample
+  Exemplos: Dj Dembas-Biancaa.mp3 ; Dj Dembas-Terror.mp3
+[6 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Aline
+  Exemplos: AQUECENDO O BUMBUM VS COLOMBIA (DJ LUAN LIMA) 2K18.mp3 ; Dadá Boladão, Tati Zaqui feat OIK - Surtada Remix BregaFunk (kondzilla.com).mp3 ; Jbl - DVD Sol e Mar Ao Vivo (Solange Almeida e Márcia Fellipe).mp3
+[17 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Aline\funk
+  Exemplos: Cardi B - WAP feat. Megan Thee Stallion [Official Audio].mp3 ; Cria de Favela.mp3 ; Deb Lima - ME USA.mp3
+[1 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Aline\funk\2021
+  Exemplos: WM, Niack e Mcs Jhowzinho e Kadinho - Separei (Clipe Oficial)_128k.mp3
+[1 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Aline\Top
+  Exemplos: MC Vitin do LJ, MC Marley e MC Luan da BS- Privilégio LETRA _160k.mp3
+[26 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Dj-Dembas
+  Exemplos: BECO DA QUEBRADA - Mingau e MC Flavinho (DJ R7) 2019.mp3 ; DJ COLOMBO - RAVE TECNO REMIX - MC MENOR MT  GW.mp3 ; DJ ERY - MONTAGEM ME LIGA DEPOIS.mp3
+[1 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Dj-Dembas\top
+  Exemplos: MUSICA ROBOTRON.mp3
+[1 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Dj-Dembas\top\2021
+  Exemplos: RITMO ENVOLVENTE - MC s PR & MENOR JC - DJ MENOR 7 & DJ MENOR DA DZ7 (MONTAGEM)_160k.mp3
+[13 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Embrazante
+  Exemplos: BERIMBAU ATÉ ET EMBRAZA - MC Duartt, MC GW, MC MN e MC Danny (DJ LW).mp3 ; BERIMBAU ATÉ ET EMBRAZA 4  - MC GW, MC Danny e MC MN (DJ LW).mp3 ; BERIMBAU GOSTOSINHO - MC GW (DJ DZ).mp3
+[51 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Encher linguiça
+  Exemplos: A NOITE É DOS SOLTEIROS - TO NEM AI - MC Topre, MC Gui Andrade, MC MM (Two Maloka).mp3 ; A SUA FILHA - MC RD, MC GW e MC Dricka (DJ Jackson Alves, DJ Paulinho e Muniz) 2020.mp3 ; AGRESSIVIDADE DAS FAVELA (DJ Juan ZM) 2030.mp3
+[23 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Funk Mandelao pesado
+  Exemplos: 4 DO ROSAS - MC RD (DJ GS).mp3 ; BROTA NA INTENÇÃO - MC Vinta (DJ Leozinho MPC).mp3 ; CAVALGANDO POR CIMA DE MIM ELA FAZ POTOQUE - MC Kitinho e DJ Guina (DJ Guina).mp3
+[1 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Magrao
+  Exemplos: ESSE FILHO NÃO É MEU - BERIMBAU EMBRAZANTE - MC Theuzyn e MC GW (DJ Braga) 2020_160k.mp3
+[13 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Mandrake
+  Exemplos: caixa-sinistra-2-baba-baby-dj-pablo-inovabeat-mcs-madan-e-djrafa-mix.mp3 ; CATUCANDO A PERERECA - MC Caio Kazzi e MC Rafa 22 (DJ Juan ZM e DJ DUUH).mp3 ; COLECIONADOR DE BCT - DJ GK BEAT e DJ GR ft. MC Caja.mp3
+[2 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Mandrake\top Mandraka
+  Exemplos: MEGA TREPA TREPA DAS SOMBRAS (DJ Wizard e DJ Léo da 17)_160k.mp3 ; MONTAGEM DO BERIMBAU ARÁBICO (DJ Mandrake) 2021_160k.mp3
+[13 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Melhora
+  Exemplos: ATÉ NA TRANSA  VC NÃO LARGA O LANÇA - MCs KITINHO , LUIGGI e YAGO - SENTA PRA CARALHO (DJ TH).mp3 ; Automotivo da Bruxaria.mp3 ; BATEU SAUDADE NÉ  - MCS 3L , KITINHO , LUKINHA e RAFA ORIGINAL (DJ TH , ERICK BERNARDO e SALATIEL).mp3
+[8 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Melhora\Melhora da melhora
+  Exemplos: BEAT FESTA EM IPANEMA - Eu quero festa, eu quero samba (FUNK REMIX) by Canal Sr. Nescau.mp3 ; BROTA XOTA 2 - MC Sapinha - vem brota denovo (DJ Bruninho PZS, DJ Tití).mp3 ; COMPREI UM LANÇA PRA BAFORAR COM ELA - HOJE É ANIVERSÁRIO DELA - MC Jacaré e DJ S2K.mp3
+[5 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Meme
+  Exemplos: EU NÃO DOU CERTO COM NINGUÉM - MC GW, MC 10 (DJ Douglinhas).mp3 ; JÁ QUE ME ENSINOU A BEBER - MC Pet e Bobii, MC Kitinho (DJ Will Beat) 2019.mp3 ; MAGRÃO DO WAGNER - MC GW, MC VN DA 85  MC LEVIN (DJ Patrick Muniz).mp3
+[30 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Musicas role\funk novo
+  Exemplos: a-caminhada.mp3 ; AUDIO-2020-02-01-16-58-47 (1).mp3 ; AUDIO-2020-02-01-16-58-47.mp3
+[286 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Musicas role\Funk Uz13
+  Exemplos: --Mc Livinho e Mc Pedrinho - O Pedrinho cresceu -(MP3_128K).mp3 ; 05 - PRESSÃO FORRÓ BOYS VOL.7(MP3_128K).mp3 ; 06 - GO PIRIGUETES FORRÓ BOYS VOL.7(MP3_128K).mp3
+[4 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Musicas role\Funk Uz13\mus\Eletro
+  Exemplos: Ai Ai Ai Felguk Cat Dealers Remix.mp3 ; Infinity Maffalda Arrocha Flip.mp3 ; Nave Espacial Videoclipe Oficial.mp3
+[28 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Musicas role\Funk Uz13\mus\Funk
+  Exemplos: A MENINA COM A PEPECA DE BONECA VS FP DO TREM BALA 2K18.mp3 ; A ONDA AGORA E NEGO NEY NEGO NEY 150 BPM DJ s LINDAO E PEDRO HENRIQUE FUNK DO NEGO NEY.mp3 ; AH E VARIAS MAMADA NA RUA SE ALGUEM PASSAR DESCE DISFARCA E CONTINUA DJ GABRIEL DO BOREL.mp3
+[11 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Musicas role\Funk Uz13\mus\TRAP
+  Exemplos: Anos Luz.mp3 ; Banco feat Predella.mp3 ; Chega de Falar de Ice Clipe Oficial.mp3
+[45 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Musicas role\Funk Uz13\mus\xd
+  Exemplos: 3am IssoQueESomDeRap.mp3 ; A Morte do Autotune.mp3 ; AMIGA FOFOQUEIRA E AMIGA FURA OLHO E ELA QUER SENTAR NO SEU LUGAR DJ PK DELAS.mp3
+[4 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Musicas role\Funk Uz13\Nova pasta
+  Exemplos: Dadá Boladão, Tati Zaqui feat OIK - Surtada Remix BregaFunk.mp3 ; mc-rd-mc-pele-dj-gui-da-z-o-2019.mp3 ; SEQUÊNCIA DO VAPO VAPO X BREGA FUNK.mp3
+[13 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Musicas role\Funk Uz13\Nova pasta\Festa 2020
+  Exemplos: BEIJO QUERIDA 2 - MC GW MC JOTINHA.mp3 ; CACHAÇA PINGA - MC Koruja, MC Talibã.mp3 ; EMBRASAMENTO DO PENTE PENTE - MC GW MC DUDU.mp3
+[38 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Musicas role\Funk Uz13\Nova pasta\Festa 2020\Mandelao
+  Exemplos: AAAAAA TO COM DEPRESSÃO FUNK MEME - MC Levin e MC Laquito - Budweiser.mp3 ; BALANÇA E BAFORA - BAFORA E MAMA.mp3 ; BATEU SAUDADE NÉ - MCs 3L, Kitinho, Rafa Original e Lukinha.mp3
+[20 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Musicas role\Funk Uz13\Nova pasta\Zap
+  Exemplos: AUD-20200123-WA0046.m4a ; AUD-20200123-WA0053.m4a ; AUD-20200123-WA0054.mp3
+[42 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Musicas role\Funk Uz13\Nova pasta\Zap\Nova pasta
+  Exemplos: AUD-20200123-WA0046.m4a ; AUD-20200123-WA0053.m4a ; AUD-20200123-WA0054.mp3
+[1 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Musicas role\Funk Uz13\uz13
+  Exemplos: vai-luan-mega-do-fode-2020-dj-patinete.mp3
+[112 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Nova pasta
+  Exemplos: 4 DO ROSAS - MC RD (DJ GS)(MP3_160K).mp3 ; AJOELHEI CHUPEI GOSTOSO O DJ WESLEY GONZAGA - MC MAGRELLA _MC RAFA 22 E MC PR MEGA DO TRAVA 02 _2020(MP3_160K)_1.mp3 ; ARROMBA PAREDÃO - MC CVS (Halc DJ)(MP3_160K)_1.mp3
+[37 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Playlist Papaleguas
+  Exemplos: BEAT BRUTAL - VOU TE MACHUCAR DAQUELE JEITO QUE TU GOSTA (DJ DZ e DJ Digo Beat).mp3 ; BERIMBAU DA GLOBO  - ( DJs Luan PJ  Mandrake ) 2020.mp3 ; BERIMBAU DAS TCHUCAS - MC GW e MC Fabinho da OSK (DJ GS).mp3
+[13 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Rave
+  Exemplos: AUTOMOTIVO - DZ7 NUNCA FALHA (DJ Juan ZM).mp3 ; BEAT Rhythm Of The Night - MC W1, MC Rafa 22 - Pega e Toma (DJ Menor PR)  2018.mp3 ; BRUXARIA FIM DE MUNDO (DJS Leo da 17,Texeira,Kn e Erik JP).mp3
+[1 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Rave\Rave Melhora
+  Exemplos: DJ LH - AUTOMOTIVO REBOLA NO MEU CAR4LH0 vs EU SENTO REBOLANDO_160k.mp3
+[3 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\Remix
+  Exemplos: MONTAGEM - BOCA DE PELO (DJ Digo Beat e DJ F7).mp3 ; TA TARADA, VOU PASSA NOITE COM ELAS, VOU COLOCAR = MEDLEY MC DIGUINHO ( DJP7 )_160k.mp3 ; VEM CA ME DA Vs VEM SENTANDO VEM Vs VEM NO BEAT DO EMPURRA - AGRESSIVO (DJ BILL) 2021_160k.mp3
+[7 arquivos] | D:\Musicas 2.0\Sitio Da Melhora\soullex
+  Exemplos: DEREK - MENAH (Prod. Tree Time).mp3 ; Dia de Baile.mp3 ; Kyan Mandrake   (Prod. Mu540).mp3
+[5 arquivos] | D:\Produção
+  Exemplos: _2020)_160k.mp3 ; lets go.mp3 ; y2meta.com - 4_AQUELA MINA DE VERMELHO - É HOJE - DJ ARANA (320 kbps).mp3
+[1 arquivos] | D:\Produção\acapella
+  Exemplos: ACAPELLAS MC DANIELS, USO LIVRE PARA DJS 130BPM.mp3
+[13 arquivos] | D:\Produção\Dj Dembass
+  Exemplos: Berimbau Automotivo Do Tim Maia(Prod. Dj Dembass).mp3 ; dream-girl-remix-official-video.mp3 ; enzo.mp3
+[48 arquivos] | D:\Produção\Dj Dembass\FUNK MANDELA 2021
+  Exemplos: 12-do-cinga-and-helipa-mc-fabelos-mc-daniel-do-helipa-mc-kelme-mc-michel-dj-leo-fr-studio-mr.wav ; A julia desce Mc Mr BIm.mp3 ; Abertura dj japa nk 2021.wav
+[9 arquivos] | D:\Produção\Dj Dembass\FUNK MANDELA 2021\Rave funk
+  Exemplos: APAGA LUZ APAGA TUDO.mp3 ; Dj japa nk Dj montanha Toma toma Hoje voce toma.mp3 ; dj_gbr_e_mc_rennan_vai_de_ladinho_que_ela_gosta_kika_louca_senta_louca.mp3
+[32 arquivos] | D:\Produção\Dj Dembass\Unique Sample
+  Exemplos: 2.wav ; 2_2.wav ; 808_100s_C2 - Kitdepontos.COm.Br - Part_1.wav
+[3 arquivos] | D:\Produção\Fl Studio
+  Exemplos: ACAPELLA-NA-RABA-TOMA-TAPAO - KITDEPONTOS.COM.BR.mp3 ; BEAT NA RABA TOMA TAPÃO.mp3 ; BEAT SE PREPARA.wav
+[7 arquivos] | D:\Produção\musica vuk
+  Exemplos: (PRESENTE DAS ANTIGAS) ACAPELA - MC VUK VUK - ENFIEI MEU VUKADÃO (ReiDoBrega Audio EDIT) - Part_1.wav ; (PRESENTE DAS ANTIGAS) ACAPELA - MC VUK VUK - ENFIEI MEU VUKADÃO (ReiDoBrega Audio EDIT).mp3 ; ACAPELA UGA UGA  MC CREU  E PERCAPELA JUNTO  COM PONTINHO   #ARSENALFUNK.mp3
+[1 arquivos] | D:\Produção\musica vuk\marcalao
+  Exemplos: PONTO - VUK VUK.mp3
+[3 arquivos] | D:\Produção\musica zina
+  Exemplos: BEAT01 - REC.wav ; PRÉVIA 1.mp3 ; PRÉVIA 2.mp3
+[1 arquivos] | D:\Produção\musica zina\ASAAS\Unknown Album
+  Exemplos: 01 ASAS.wav
+[3 arquivos] | D:\Produção\musica zina\ASAAS\Unknown Album(2)
+  Exemplos: 01 REC-2023-01-29 - Part_1.wav ; 01 REC-2023-01-29 - Part_2.wav ; 01 REC-2023-01-29.wav
+[1 arquivos] | D:\Produção\musica zina\Unknown Artist\Unknown Album
+  Exemplos: 01 REC-2023-01-28.wav
+[1 arquivos] | D:\Produção\musica zina\ZINAA\Unknown Album
+  Exemplos: 01 REC-2023-01-29.wav
+[3 arquivos] | D:\Produção\musica zina\Zinaaa\Unknown Album
+  Exemplos: 01 Zinaaa - Part_1.wav ; 01 Zinaaa - Part_2.wav ; 01 Zinaaa.wav
+[5 arquivos] | D:\Produção\Musicas
+  Exemplos: Adrinoia.mp3 ; luiz.mp3 ; WhatsAp.mp3
+[9 arquivos] | D:\Produção\soltos
+  Exemplos: _CORSA DO CAIXA - Mc´s Vitin Dz7, Amandinha Zs e Menor Jc (DJ Roca)_160k.mp3 ; Base Funk Antigo_160k.mp3 ; Douglas e Vinícius - Figurinha - part. MC Bruninho_160k.mp3

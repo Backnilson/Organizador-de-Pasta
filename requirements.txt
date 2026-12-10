@@ -1,0 +1,7 @@
+mutagen
+rapidfuzz
+shazamio
+google-genai
+groq
+flet
+python-dotenv
