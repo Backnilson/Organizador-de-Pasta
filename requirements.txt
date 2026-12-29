@@ -5,3 +5,4 @@ google-genai
 groq
 flet
 python-dotenv
+spotipy
